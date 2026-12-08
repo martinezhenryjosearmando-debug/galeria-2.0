@@ -1,0 +1,38 @@
+.galeria{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 200px;
+    gap: 1rem;
+
+}
+
+.galeria figure{margin: 0%;}
+.galeria img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.destacado {grid-column: span 2; }
+.alta {grid-row: span 4;}
+
+body{
+    background-color: #a52a2a;
+    text-align: center;
+    justify-content: center;
+}
+
+@media (Max-width: 788px) {
+.galeria{
+Grid-template-columns: repeat (1, 1fr);
+Padding: 23px;
+Gap:  17px;
+}
+}
+ @media (Max-width: 480px) {
+  .galeria {
+    grid-template-columns: 1fr;
+    padding: 15px;
+    gap: 12px;
+  }
+}
