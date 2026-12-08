@@ -4,4 +4,4 @@ Jose Armando Martinez Henry
 
 4to D
 
-![Image Alt](image_url)
+![Image Alt](https://github.com/martinezhenryjosearmando-debug/galeria-2.0/blob/9ab67f7bf53861964459139dee97eefa7be80015/Captura%20de%20pantalla%202026-12-08%20185006.png)
